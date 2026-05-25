@@ -11,13 +11,16 @@ config_version=5
 [application]
 
 config/name="大侠传"
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="res://scenes/boot.tscn"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [autoload]
 
 ItemDatabase="*res://scripts/items/item_database.gd"
+SceneManager="*res://scripts/managers/scene_manager.gd"
+SettingsManager="*res://scripts/managers/settings_manager.gd"
+SaveManager="*res://scripts/managers/save_manager.gd"
 
 [display]
 
