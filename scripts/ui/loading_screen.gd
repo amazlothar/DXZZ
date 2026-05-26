@@ -57,3 +57,6 @@ func _process(_delta: float) -> void:
 	elif status == ResourceLoader.THREAD_LOAD_IN_PROGRESS:
 		var bar_w := _progress_bar_bg.size.x
 		_progress_bar_fill.size.x = bar_w * 0.5
+	elif status == ResourceLoader.THREAD_LOAD_FAILED:
+		_loading_label.text = "加载失败！"
+		_loading_label.add_theme_color_override("font_color", Color(0.85, 0.25, 0.20))

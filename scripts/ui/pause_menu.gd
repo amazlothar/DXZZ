@@ -25,25 +25,25 @@ func _build_ui() -> void:
 	var title := Label.new()
 	title.text = "暂停"
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	title.position = Vector2(-15, -45)
-	title.size = Vector2(30, 14)
+	title.position = Vector2(50, 5)
+	title.size = Vector2(60, 14)
 	title.add_theme_font_size_override("font_size", 8)
 	title.add_theme_color_override("font_color", Color(0.85, 0.75, 0.50))
 	panel.add_child(title)
 
 	var resume_btn := Button.new()
 	resume_btn.text = "继续游戏"
-	resume_btn.position = Vector2(-40, -20)
+	resume_btn.position = Vector2(20, 25)
 	resume_btn.size = Vector2(80, 20)
 	resume_btn.pressed.connect(_on_resume)
-	add_child(resume_btn)
+	panel.add_child(resume_btn)
 
 	var menu_btn := Button.new()
 	menu_btn.text = "返回主菜单"
-	menu_btn.position = Vector2(-40, 10)
+	menu_btn.position = Vector2(20, 50)
 	menu_btn.size = Vector2(80, 20)
 	menu_btn.pressed.connect(_on_return_to_menu)
-	add_child(menu_btn)
+	panel.add_child(menu_btn)
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_cancel"):
