@@ -13,10 +13,10 @@ var direction: Vector2 = Vector2.DOWN
 var player: Node2D
 var is_dead: bool = false
 var attack_timer: float = 0.0
-var hurt_flash_timer: float = 0.0
+va vr hurt_flash_timer: float = 0.0
 
 var hp_bar: ProgressBar
-var hp_bar_bg: ColorRect
+var hp_bar_bg: ColorRectk
 var hp_bar_fill: ColorRect
 
 @onready var sprite: Sprite2D = $Sprite2D
